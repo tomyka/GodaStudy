@@ -721,5 +721,124 @@
     "subject": "Lietuvių k.",
     "mark": 9,
     "kind": "A"
+  },
+  {
+    "date": "2026-09-30",
+    "month": "2026-09",
+    "subject": "Lietuvių k.",
+    "mark": 6,
+    "kind": "A"
+  },
+  {
+    "date": "2026-10-01",
+    "month": "2026-10",
+    "subject": "Anglų k.",
+    "mark": 10,
+    "kind": "A"
+  },
+  {
+    "date": "2026-10-08",
+    "month": "2026-10",
+    "subject": "Anglų k.",
+    "mark": 10,
+    "kind": "A"
+  },
+  {
+    "date": "2026-10-08",
+    "month": "2026-10",
+    "subject": "Geografija",
+    "mark": 9,
+    "kind": "A"
+  },
+  {
+    "date": "2026-10-09",
+    "month": "2026-10",
+    "subject": "Matematika",
+    "mark": 8,
+    "kind": "K"
+  },
+  {
+    "date": "2026-10-13",
+    "month": "2026-10",
+    "subject": "Informatika",
+    "mark": 10,
+    "kind": "A"
+  },
+  {
+    "date": "2026-10-14",
+    "month": "2026-10",
+    "subject": "Fizika",
+    "mark": 10,
+    "kind": "A"
+  },
+  {
+    "date": "2026-10-15",
+    "month": "2026-10",
+    "subject": "Anglų k.",
+    "mark": 10,
+    "kind": "A"
+  },
+  {
+    "date": "2026-10-15",
+    "month": "2026-10",
+    "subject": "Istorija",
+    "mark": 10,
+    "kind": "A"
+  },
+  {
+    "date": "2026-10-19",
+    "month": "2026-10",
+    "subject": "Lietuvių k.",
+    "mark": 8,
+    "kind": "A"
+  },
+  {
+    "date": "2026-10-20",
+    "month": "2026-10",
+    "subject": "Prancūzų k.",
+    "mark": 10,
+    "kind": "K"
+  },
+  {
+    "date": "2026-10-21",
+    "month": "2026-10",
+    "subject": "Istorija",
+    "mark": 10,
+    "kind": "A"
+  },
+  {
+    "date": "2026-10-22",
+    "month": "2026-10",
+    "subject": "Anglų k.",
+    "mark": 9,
+    "kind": "K"
+  },
+  {
+    "date": "2026-10-23",
+    "month": "2026-10",
+    "subject": "Matematika",
+    "mark": 7,
+    "kind": "K"
+  },
+  {
+    "date": "2026-10-26",
+    "month": "2026-10",
+    "subject": "Matematika",
+    "mark": 10,
+    "kind": "A"
+  },
+  {
+    "date": "2026-10-27",
+    "month": "2026-10",
+    "subject": "Chemija",
+    "mark": 9,
+    "kind": "K"
+  },
+  {
+    "date": "2026-10-27",
+    "month": "2026-10",
+    "subject": "Informatika",
+    "mark": 10,
+    "kind": "A"
   }
 ]

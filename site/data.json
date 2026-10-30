@@ -3,7 +3,7 @@
     "name": "Goda"
   },
   "repo": "tomyka/GodaStudy",
-  "updatedAt": "2026-10-05",
+  "updatedAt": "2026-10-30",
   "kinds": {
     "A": {
       "name": "Mark",
@@ -113,10 +113,18 @@
     },
     {
       "month": "2026-09",
-      "earned": 33,
-      "earnedTotal": 312,
+      "earned": 23,
+      "earnedTotal": 302,
+      "paidTotal": 279,
+      "balance": 23,
+      "year": "8th grade"
+    },
+    {
+      "month": "2026-10",
+      "earned": 78,
+      "earnedTotal": 380,
       "paidTotal": 312,
-      "balance": 0,
+      "balance": 68,
       "year": "8th grade"
     }
   ],
@@ -330,9 +338,40 @@
           ],
           "earned": 5,
           "total": 85
+        },
+        {
+          "month": "2026-10",
+          "marks": [
+            {
+              "date": "2026-10-01",
+              "mark": 10,
+              "kind": "A",
+              "eur": 5
+            },
+            {
+              "date": "2026-10-08",
+              "mark": 10,
+              "kind": "A",
+              "eur": 5
+            },
+            {
+              "date": "2026-10-15",
+              "mark": 10,
+              "kind": "A",
+              "eur": 5
+            },
+            {
+              "date": "2026-10-22",
+              "mark": 9,
+              "kind": "K",
+              "eur": 10
+            }
+          ],
+          "earned": 25,
+          "total": 110
         }
       ],
-      "total": 85
+      "total": 110
     },
     {
       "name": "Biologija",
@@ -479,6 +518,12 @@
           "marks": [],
           "earned": 0,
           "total": 7
+        },
+        {
+          "month": "2026-10",
+          "marks": [],
+          "earned": 0,
+          "total": 7
         }
       ],
       "total": 7
@@ -558,9 +603,22 @@
           ],
           "earned": 0,
           "total": 0
+        },
+        {
+          "month": "2026-10",
+          "marks": [
+            {
+              "date": "2026-10-27",
+              "mark": 9,
+              "kind": "K",
+              "eur": 10
+            }
+          ],
+          "earned": 10,
+          "total": 10
         }
       ],
-      "total": 0
+      "total": 10
     },
     {
       "name": "Fizika",
@@ -679,9 +737,22 @@
           ],
           "earned": 5,
           "total": -34
+        },
+        {
+          "month": "2026-10",
+          "marks": [
+            {
+              "date": "2026-10-14",
+              "mark": 10,
+              "kind": "A",
+              "eur": 5
+            }
+          ],
+          "earned": 5,
+          "total": -29
         }
       ],
-      "total": -34
+      "total": -29
     },
     {
       "name": "Geografija",
@@ -810,9 +881,22 @@
           ],
           "earned": 5,
           "total": 43
+        },
+        {
+          "month": "2026-10",
+          "marks": [
+            {
+              "date": "2026-10-08",
+              "mark": 9,
+              "kind": "A",
+              "eur": 3
+            }
+          ],
+          "earned": 3,
+          "total": 46
         }
       ],
-      "total": 43
+      "total": 46
     },
     {
       "name": "Informatika",
@@ -913,9 +997,28 @@
           ],
           "earned": 5,
           "total": 13
+        },
+        {
+          "month": "2026-10",
+          "marks": [
+            {
+              "date": "2026-10-13",
+              "mark": 10,
+              "kind": "A",
+              "eur": 5
+            },
+            {
+              "date": "2026-10-27",
+              "mark": 10,
+              "kind": "A",
+              "eur": 5
+            }
+          ],
+          "earned": 10,
+          "total": 23
         }
       ],
-      "total": 13
+      "total": 23
     },
     {
       "name": "Istorija",
@@ -1044,9 +1147,28 @@
           ],
           "earned": 5,
           "total": 41
+        },
+        {
+          "month": "2026-10",
+          "marks": [
+            {
+              "date": "2026-10-15",
+              "mark": 10,
+              "kind": "A",
+              "eur": 5
+            },
+            {
+              "date": "2026-10-21",
+              "mark": 10,
+              "kind": "A",
+              "eur": 5
+            }
+          ],
+          "earned": 10,
+          "total": 51
         }
       ],
-      "total": 41
+      "total": 51
     },
     {
       "name": "Lietuvių k.",
@@ -1218,13 +1340,32 @@
               "mark": 9,
               "kind": "A",
               "eur": 3
+            },
+            {
+              "date": "2026-09-30",
+              "mark": 6,
+              "kind": "A",
+              "eur": -10
             }
           ],
-          "earned": 3,
-          "total": 20
+          "earned": -7,
+          "total": 10
+        },
+        {
+          "month": "2026-10",
+          "marks": [
+            {
+              "date": "2026-10-19",
+              "mark": 8,
+              "kind": "A",
+              "eur": 0
+            }
+          ],
+          "earned": 0,
+          "total": 10
         }
       ],
-      "total": 20
+      "total": 10
     },
     {
       "name": "Matematika",
@@ -1397,9 +1538,34 @@
           ],
           "earned": 5,
           "total": 91
+        },
+        {
+          "month": "2026-10",
+          "marks": [
+            {
+              "date": "2026-10-09",
+              "mark": 8,
+              "kind": "K",
+              "eur": 0
+            },
+            {
+              "date": "2026-10-23",
+              "mark": 7,
+              "kind": "K",
+              "eur": -10
+            },
+            {
+              "date": "2026-10-26",
+              "mark": 10,
+              "kind": "A",
+              "eur": 5
+            }
+          ],
+          "earned": -5,
+          "total": 86
         }
       ],
-      "total": 91
+      "total": 86
     },
     {
       "name": "Prancūzų k.",
@@ -1516,9 +1682,22 @@
           "marks": [],
           "earned": 0,
           "total": 46
+        },
+        {
+          "month": "2026-10",
+          "marks": [
+            {
+              "date": "2026-10-20",
+              "mark": 10,
+              "kind": "K",
+              "eur": 20
+            }
+          ],
+          "earned": 20,
+          "total": 66
         }
       ],
-      "total": 46
+      "total": 66
     }
   ],
   "payments": [
@@ -1590,12 +1769,12 @@
       "date": "2026-10-05",
       "eur": 33,
       "note": "for September",
-      "month": 10,
+      "month": 11,
       "paidTotal": 312,
-      "balanceAfter": 0
+      "balanceAfter": 68
     }
   ],
-  "earned": 312,
+  "earned": 380,
   "paid": 312,
-  "balance": 0
+  "balance": 68
 }
