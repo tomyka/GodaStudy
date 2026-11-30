@@ -3,7 +3,7 @@
     "name": "Goda"
   },
   "repo": "tomyka/GodaStudy",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-01",
   "kinds": {
     "A": {
       "name": "Mark",
@@ -121,10 +121,18 @@
     },
     {
       "month": "2026-10",
-      "earned": 78,
-      "earnedTotal": 380,
+      "earned": 83,
+      "earnedTotal": 385,
       "paidTotal": 312,
-      "balance": 68,
+      "balance": 73,
+      "year": "8th grade"
+    },
+    {
+      "month": "2026-11",
+      "earned": 1,
+      "earnedTotal": 386,
+      "paidTotal": 312,
+      "balance": 74,
       "year": "8th grade"
     }
   ],
@@ -369,9 +377,28 @@
           ],
           "earned": 25,
           "total": 110
+        },
+        {
+          "month": "2026-11",
+          "marks": [
+            {
+              "date": "2026-11-23",
+              "mark": 10,
+              "kind": "A",
+              "eur": 5
+            },
+            {
+              "date": "2026-11-26",
+              "mark": 7,
+              "kind": "K",
+              "eur": -10
+            }
+          ],
+          "earned": -5,
+          "total": 105
         }
       ],
-      "total": 110
+      "total": 105
     },
     {
       "name": "Biologija",
@@ -521,7 +548,27 @@
         },
         {
           "month": "2026-10",
-          "marks": [],
+          "marks": [
+            {
+              "date": "2026-10-19",
+              "mark": 8,
+              "kind": "A",
+              "eur": 0
+            }
+          ],
+          "earned": 0,
+          "total": 7
+        },
+        {
+          "month": "2026-11",
+          "marks": [
+            {
+              "date": "2026-11-16",
+              "mark": 8,
+              "kind": "A",
+              "eur": 0
+            }
+          ],
           "earned": 0,
           "total": 7
         }
@@ -615,6 +662,12 @@
             }
           ],
           "earned": 10,
+          "total": 10
+        },
+        {
+          "month": "2026-11",
+          "marks": [],
+          "earned": 0,
           "total": 10
         }
       ],
@@ -746,13 +799,25 @@
               "mark": 10,
               "kind": "A",
               "eur": 5
+            },
+            {
+              "date": "2026-10-28",
+              "mark": 10,
+              "kind": "A",
+              "eur": 5
             }
           ],
-          "earned": 5,
-          "total": -29
+          "earned": 10,
+          "total": -24
+        },
+        {
+          "month": "2026-11",
+          "marks": [],
+          "earned": 0,
+          "total": -24
         }
       ],
-      "total": -29
+      "total": -24
     },
     {
       "name": "Geografija",
@@ -894,9 +959,22 @@
           ],
           "earned": 3,
           "total": 46
+        },
+        {
+          "month": "2026-11",
+          "marks": [
+            {
+              "date": "2026-11-19",
+              "mark": 10,
+              "kind": "A",
+              "eur": 5
+            }
+          ],
+          "earned": 5,
+          "total": 51
         }
       ],
-      "total": 46
+      "total": 51
     },
     {
       "name": "Informatika",
@@ -1015,6 +1093,12 @@
             }
           ],
           "earned": 10,
+          "total": 23
+        },
+        {
+          "month": "2026-11",
+          "marks": [],
+          "earned": 0,
           "total": 23
         }
       ],
@@ -1166,9 +1250,22 @@
           ],
           "earned": 10,
           "total": 51
+        },
+        {
+          "month": "2026-11",
+          "marks": [
+            {
+              "date": "2026-11-25",
+              "mark": 9,
+              "kind": "A",
+              "eur": 3
+            }
+          ],
+          "earned": 3,
+          "total": 54
         }
       ],
-      "total": 51
+      "total": 54
     },
     {
       "name": "Lietuvių k.",
@@ -1363,9 +1460,28 @@
           ],
           "earned": 0,
           "total": 10
+        },
+        {
+          "month": "2026-11",
+          "marks": [
+            {
+              "date": "2026-11-13",
+              "mark": 8,
+              "kind": "A",
+              "eur": 0
+            },
+            {
+              "date": "2026-11-13",
+              "mark": 7,
+              "kind": "A",
+              "eur": -5
+            }
+          ],
+          "earned": -5,
+          "total": 5
         }
       ],
-      "total": 10
+      "total": 5
     },
     {
       "name": "Matematika",
@@ -1563,9 +1679,22 @@
           ],
           "earned": -5,
           "total": 86
+        },
+        {
+          "month": "2026-11",
+          "marks": [
+            {
+              "date": "2026-11-20",
+              "mark": 9,
+              "kind": "A",
+              "eur": 3
+            }
+          ],
+          "earned": 3,
+          "total": 89
         }
       ],
-      "total": 86
+      "total": 89
     },
     {
       "name": "Prancūzų k.",
@@ -1695,6 +1824,12 @@
           ],
           "earned": 20,
           "total": 66
+        },
+        {
+          "month": "2026-11",
+          "marks": [],
+          "earned": 0,
+          "total": 66
         }
       ],
       "total": 66
@@ -1771,10 +1906,10 @@
       "note": "for September",
       "month": 11,
       "paidTotal": 312,
-      "balanceAfter": 68
+      "balanceAfter": 73
     }
   ],
-  "earned": 380,
+  "earned": 386,
   "paid": 312,
-  "balance": 68
+  "balance": 74
 }
