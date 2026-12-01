@@ -131,8 +131,8 @@
       "month": "2026-11",
       "earned": 1,
       "earnedTotal": 386,
-      "paidTotal": 312,
-      "balance": 74,
+      "paidTotal": 386,
+      "balance": 0,
       "year": "8th grade"
     }
   ],
@@ -1907,9 +1907,23 @@
       "month": 11,
       "paidTotal": 312,
       "balanceAfter": 73
+    },
+    {
+      "date": "2026-11-11",
+      "eur": 68,
+      "month": 12,
+      "paidTotal": 380,
+      "balanceAfter": 6
+    },
+    {
+      "date": "2026-12-01",
+      "eur": 6,
+      "month": 12,
+      "paidTotal": 386,
+      "balanceAfter": 0
     }
   ],
   "earned": 386,
-  "paid": 312,
-  "balance": 74
+  "paid": 386,
+  "balance": 0
 }
